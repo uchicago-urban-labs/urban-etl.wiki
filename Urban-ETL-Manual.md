@@ -1,13 +1,18 @@
 This manual contains full descriptions for the functionality of Urban ETL.
 
+## Extract
+
+## Utility
+Utility functions are used to perform tasks that don't make edits to data, like head or get column names.
+
+### `table.headers()`
+
++ Returns the headers/column names of the table, given as a list.
+
 ## Transform 
-This file contains in-depth descriptions for using UrbanETL transform functions.
+Transform functions directly edit the table contained within the UrbanETL class object.
 
-### `transform.headers(Extract)`
-
-+ Returns the headers of the Extract table given as a tuple.
-
-### `transform.link(data=[], how='eblink', interactive=False, links=[], uids=[], types=[], iterations=100000, alpha=1, beta=999 out='pairs')`
+### `table.link(data=[table2, table3], how='eblink', interactive=False, links=[], uids=[], types=[], iterations=100000, alpha=1, beta=999 out='pairs')`
 
 + Performs data linkage between multiple datasets.
 
