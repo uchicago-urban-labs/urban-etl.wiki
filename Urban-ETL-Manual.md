@@ -1,5 +1,3 @@
-# Urban ETL manual
-
 This manual contains full descriptions for the functionality of Urban ETL.
 
 ## Transform 
